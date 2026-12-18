@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivek Studio</title>
+<meta name="description" content="Apps, games and tools by Vivek Studio, with links to builds and privacy policies.">
+<style>
+  :root { --bg: #F4F5F7; --card: #fff; --line: #E4E6EA; --text: #121417;
+          --muted: #5B616B; --link: #C2410C; --tag: #EEF0F3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121417; --card: #1B1E23; --line: #2A2E35; --text: #ECEEF1;
+            --muted: #9AA1AC; --link: #FB923C; --tag: #262A31; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Inter, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 36px 0 12px; }
+  .lead { color: var(--muted); margin: 0 0 8px; }
+  a { color: var(--link); }
+  .project { background: var(--card); border: 1px solid var(--line);
+             border-radius: 14px; padding: 16px 20px; margin: 0 0 12px; }
+  .project h3 { font-size: 18px; margin: 0 0 2px; }
+  .project p { margin: 4px 0 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 6px; padding: 0;
+          list-style: none; font-size: 13px; color: var(--muted); }
+  .tags li { background: var(--tag); border-radius: 999px; padding: 1px 10px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px;
+       margin: 0; font-size: 15px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  .none { color: var(--muted); }
+  footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Vivek Studio</h1>
+<p class="lead">Apps, games and tools I build, with links to their privacy policies, and to the code where it is public.</p>
+
+<h2>Projects on GitHub</h2>
+
+<section class="project" id="towcheck">
+  <h3>TowCheck</h3>
+  <ul class="tags"><li>Mobile app</li><li>Flutter</li><li>iOS and Android</li></ul>
+  <p>An offline, no-account app that checks a loaded tow vehicle and caravan against their weight limits from the compliance-plate figures, then suggests what to unload.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">Coming soon to app stores</dd>
+    <dt>Privacy</dt><dd><a href="towcheck/privacy-policy.html">TowCheck privacy policy</a></dd>
+  </dl>
+</section>
+
+<section class="project" id="chainstreak">
+  <h3>Chainstreak</h3>
+  <ul class="tags"><li>Mobile app</li><li>Flutter</li><li>iOS and Android</li></ul>
+  <p>A pay-once habit and streak tracker. Your habits stay on your phone, with no account, no ads and no subscription.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">Coming soon to app stores</dd>
+    <dt>Privacy</dt><dd><a href="chainstreak/privacy-policy.html">Chainstreak privacy policy</a></dd>
+  </dl>
+</section>
+
+<section class="project" id="sizerightid">
+  <h3>SizeRightID</h3>
+  <ul class="tags"><li>Mobile app</li><li>Flutter</li><li>iOS and Android</li></ul>
+  <p>A passport and ID photo maker. Pick a preset or set your own photo requirements, and everything runs on the phone.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">Coming soon to app stores</dd>
+    <dt>Privacy</dt><dd class="none">Coming soon</dd>
+  </dl>
+</section>
+
+<section class="project" id="slideout">
+  <h3>Slide Out</h3>
+  <ul class="tags"><li>Mobile game</li><li>Unity</li><li>iOS and Android</li></ul>
+  <p>A casual sliding-tile puzzle game: tap tiles to slide them off the board.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">Coming soon to app stores</dd>
+    <dt>Privacy</dt><dd class="none">Coming soon</dd>
+  </dl>
+</section>
+
+<section class="project" id="slideshow">
+  <h3>Photo Slideshow App</h3>
+  <ul class="tags"><li>Tablet and desktop app</li><li>Flutter</li><li>iPad, Android tablets, macOS</li></ul>
+  <p>Builds photo albums from local files, links and Unsplash, and plays them as full-screen slideshows for photo frames and ambient displays.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">None yet</dd>
+    <dt>Privacy</dt><dd class="none">Not published</dd>
+  </dl>
+</section>
+
+<section class="project" id="tieout">
+  <h3>Tieout</h3>
+  <ul class="tags"><li>Web app</li><li>React</li></ul>
+  <p>Compares two Excel or CSV workbooks cell by cell in the browser, for checking that old and new data exports agree. Your files never leave your computer.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">None yet</dd>
+    <dt>Privacy</dt><dd class="none">Not published</dd>
+  </dl>
+</section>
+
+<section class="project" id="keepawaketool">
+  <h3>KeepAwakeTool</h3>
+  <ul class="tags"><li>Desktop utility</li><li>.NET</li><li>Windows, macOS planned</li></ul>
+  <p>A small background tool that keeps your computer active so chat apps keep showing you as available, with optional screen-off and stay-awake-only modes.</p>
+  <dl>
+    <dt>Code</dt><dd><a href="https://github.com/vivekstudio/keepawaketool">vivekstudio/keepawaketool</a></dd>
+    <dt>Releases</dt><dd class="none">None yet</dd>
+    <dt>Privacy</dt><dd class="none">Not published</dd>
+  </dl>
+</section>
+
+<section class="project" id="static-htmls">
+  <h3>Static HTMLs</h3>
+  <ul class="tags"><li>Web pages</li><li>HTML</li></ul>
+  <p>Single-file web tools, including a Victorian first home buyer planner for stamp duty, schemes, repayments and equity.</p>
+  <dl>
+    <dt>Code</dt><dd><a href="https://github.com/vivekstudio/Static-HTMLs">vivekstudio/Static-HTMLs</a></dd>
+    <dt>Releases</dt><dd class="none">None yet</dd>
+    <dt>Privacy</dt><dd class="none">Not published</dd>
+  </dl>
+</section>
+
+<section class="project" id="me">
+  <h3>Portfolio</h3>
+  <ul class="tags"><li>Website</li><li>React</li></ul>
+  <p>My interactive portfolio site, with three visual styles, light and dark themes and a small terminal you can type into.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">None yet</dd>
+    <dt>Privacy</dt><dd class="none">Not published</dd>
+  </dl>
+</section>
+
+<section class="project" id="homelab">
+  <h3>Homelab</h3>
+  <ul class="tags"><li>Infrastructure</li><li>Proxmox</li><li>Docker</li></ul>
+  <p>My self-hosted home infrastructure: containerised services behind single sign-on, with automatic certificates, monitoring and backups.</p>
+  <dl>
+    <dt>Releases</dt><dd class="none">None yet</dd>
+    <dt>Privacy</dt><dd class="none">Not published</dd>
+  </dl>
+</section>
+
+<footer>Questions about any app: <a href="mailto:info@vchub.online">info@vchub.online</a></footer>
+</main>
+</body>
+</html>
