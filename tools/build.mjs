@@ -52,6 +52,7 @@ export function validate(projects) {
     if (p.repo && !/^https:\/\/github\.com\/vivekstudio\/[A-Za-z0-9._-]+$/.test(p.repo)) {
       errors.push(`${where}: repo must be a github.com/vivekstudio address (only for public repos)`);
     }
+    if (p.github !== undefined && !/^[A-Za-z0-9._-]+$/.test(p.github)) errors.push(`${where}: github must be a repo name, like slideshow_app`);
     if (p.download) {
       if (!p.repo) errors.push(`${where}: download is only for public repos (give repo too)`);
       else if (!p.download.startsWith(`${p.repo}/releases`)) errors.push(`${where}: download must be a releases page of its own repo`);

@@ -1,0 +1,115 @@
+name: Sync projects
+
+# Once a day, compare every repo on github.com/vivekstudio with projects.json
+# and open (or update) a pull request when something changed.
+#
+# Auto-merge: if this workflow's own sync pull request (branch
+# auto/sync-projects) has gone more than 2 days without a new change and nobody asked for
+# changes on it, the next daily run checks it again and merges it. To stop a
+# merge, request changes on the pull request, or close it. No other pull
+# request is ever merged by this workflow.
+on:
+  schedule:
+    - cron: '0 20 * * *' # 7 AM in Melbourne in summer, 6 AM in winter
+  workflow_dispatch:
+  repository_dispatch:
+    types: [project-updated]
+
+permissions:
+  contents: write
+  pull-requests: write
+  pages: write
+
+concurrency:
+  group: sync-projects
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: auto/sync-projects
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Merge the sync pull request if it has waited more than 2 days
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WAIT_SECONDS: 172800 # 2 days
+        run: |
+          pr=$(gh pr list --head "$BRANCH" --base main --state open \
+            --json number,commits,reviewDecision,author,isDraft \
+            --jq '[.[] | select(.author.login == "app/github-actions" or .author.login == "github-actions[bot]")][0] // empty')
+          if [ -z "$pr" ]; then echo "No open sync pull request."; exit 0; fi
+          num=$(jq -r .number <<<"$pr")
+          # Counted from the newest change on it, so a change added today waits 2 days too.
+          created=$(jq -r '.commits[-1].committedDate' <<<"$pr")
+          decision=$(jq -r '.reviewDecision // ""' <<<"$pr")
+          draft=$(jq -r .isDraft <<<"$pr")
+          age=$(( $(date +%s) - $(date -d "$created" +%s) ))
+          if [ "$age" -le "$WAIT_SECONDS" ]; then echo "Sync pull request #$num changed less than 2 days ago."; exit 0; fi
+          if [ "$decision" = "CHANGES_REQUESTED" ] || [ "$draft" = "true" ]; then
+            echo "Sync pull request #$num has changes requested or is a draft, so it is left alone."; exit 0
+          fi
+          git fetch origin "$BRANCH"
+          git checkout --detach "origin/$BRANCH"
+          node --test
+          node tools/build.mjs --check
+          gh pr merge "$num" --squash --delete-branch \
+            --subject "Sync projects with the vivekstudio repos (merged after 2 days)"
+          echo "Merged sync pull request #$num after 2 days." >> "$GITHUB_STEP_SUMMARY"
+          # A merge made by this workflow may not start a GitHub Pages build by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null 2>&1 || true
+          git fetch origin main
+          git checkout -B main origin/main
+
+      - name: Start from the open sync pull request, if there is one
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          echo "OPEN_PR=$open" >> "$GITHUB_ENV"
+          if [ -n "$open" ]; then
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+          else
+            git checkout -B "$BRANCH"
+          fi
+
+      - name: Compare repos with projects.json
+        env:
+          GH_TOKEN: ${{ secrets.PROJECTS_READ_TOKEN }}
+        run: node tools/sync.mjs --report "$RUNNER_TEMP/sync-report.md"
+
+      - name: Rebuild the page and run the checks
+        run: |
+          node tools/build.mjs
+          node --test
+          node tools/build.mjs --check
+
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat "$RUNNER_TEMP/sync-report.md" >> "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet; then
+            echo "projects.json is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Sync projects with the vivekstudio repos"
+          if [ -n "$OPEN_PR" ]; then
+            git push origin "$BRANCH"
+            gh pr edit "$OPEN_PR" --body-file "$RUNNER_TEMP/sync-report.md"
+          else
+            git push --force origin "$BRANCH"
+            gh pr create --base main --head "$BRANCH" \
+              --title "Sync projects with the vivekstudio repos" \
+              --body-file "$RUNNER_TEMP/sync-report.md"
+          fi
