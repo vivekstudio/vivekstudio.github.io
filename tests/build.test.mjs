@@ -24,6 +24,13 @@ test('a repo outside vivekstudio is refused', () => {
   assert.ok(errors.some((e) => e.includes('repo must be')));
 });
 
+test('download links are only for public repos and their own releases', () => {
+  const repo = 'https://github.com/vivekstudio/pub';
+  assert.deepEqual(validate([{ ...base, repo, download: `${repo}/releases/latest` }]), []);
+  assert.ok(validate([{ ...base, download: `${repo}/releases/latest` }]).some((e) => e.includes('only for public repos')));
+  assert.ok(validate([{ ...base, repo, download: 'https://github.com/vivekstudio/other/releases' }]).some((e) => e.includes('its own repo')));
+});
+
 test('unknown status and category are refused', () => {
   const errors = validate([{ ...base, status: 'Done', category: 'Toys' }]);
   assert.equal(errors.filter((e) => /status|category/.test(e)).length, 2);

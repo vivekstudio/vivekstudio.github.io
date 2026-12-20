@@ -52,6 +52,10 @@ export function validate(projects) {
     if (p.repo && !/^https:\/\/github\.com\/vivekstudio\/[A-Za-z0-9._-]+$/.test(p.repo)) {
       errors.push(`${where}: repo must be a github.com/vivekstudio address (only for public repos)`);
     }
+    if (p.download) {
+      if (!p.repo) errors.push(`${where}: download is only for public repos (give repo too)`);
+      else if (!p.download.startsWith(`${p.repo}/releases`)) errors.push(`${where}: download must be a releases page of its own repo`);
+    }
     if (p.privacy) {
       if (!/^[a-z0-9-]+\/privacy-policy\.html$/.test(p.privacy)) errors.push(`${where}: privacy must look like name/privacy-policy.html`);
       else if (!existsSync(join(root, p.privacy))) errors.push(`${where}: ${p.privacy} does not exist`);
@@ -68,6 +72,7 @@ function card(p) {
   const links = [];
   if (p.repo) links.push(`<a href="${esc(p.repo)}">View code</a>`);
   else links.push('<span class="private"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Private code</span>');
+  if (p.download) links.push(`<a href="${esc(p.download)}">Download</a>`);
   if (p.privacy) links.push(`<a href="${esc(p.privacy)}">Privacy policy</a>`);
   if (p.live) links.push(`<a href="${esc(p.live)}">Try it live</a>`);
   return [

@@ -47,6 +47,14 @@
       "tags": ["Flutter", "iPad", "Android tablets", "macOS"]
     },
     {
+      "id": "reelslide",
+      "name": "ReelSlide",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "Photo slideshows that loop, lock and play on a TV, for iPad, Android tablets and Mac.",
+      "tags": ["Flutter", "iPad", "Android tablets", "macOS"]
+    },
+    {
       "id": "tieout",
       "name": "Tieout",
       "category": "Web",
@@ -68,10 +76,11 @@
       "id": "keepawaketool",
       "name": "KeepAwakeTool",
       "category": "Tools",
-      "status": "Public code",
-      "about": "A small Windows tray app that keeps your PC awake and your chat status Available while you step away, with screen-off and power-save modes.",
-      "tags": [".NET", "Windows"],
-      "repo": "https://github.com/vivekstudio/keepawaketool"
+      "status": "Live",
+      "about": "A small Windows tray and Mac menu bar app that keeps your computer awake and your chat status Available while you step away, with screen-off and power-save modes.",
+      "tags": [".NET", "Windows", "macOS"],
+      "repo": "https://github.com/vivekstudio/keepawaketool",
+      "download": "https://github.com/vivekstudio/keepawaketool/releases/latest"
     },
     {
       "id": "portfolio",

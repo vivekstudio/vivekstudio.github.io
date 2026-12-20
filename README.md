@@ -16,7 +16,8 @@ New ones follow the same pattern: `<app>/privacy-policy.html`.
 ## Add or change a project
 
 1. Edit `projects.json`. Only public repos get a `repo` link; private ones show
-   without code links. Give `privacy` only once that page exists.
+   without code links. Give `privacy` only once that page exists. A public repo
+   with releases can also have `download`, pointing at its own releases page.
 2. Run `node tools/build.mjs` to write the cards, the apps table and the counters
    into `index.html`.
 3. Run `node --test` and `node tools/build.mjs --check`, then commit both
