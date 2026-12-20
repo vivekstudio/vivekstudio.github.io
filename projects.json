@@ -1,0 +1,93 @@
+{
+  "projects": [
+    {
+      "id": "towcheck",
+      "name": "TowCheck",
+      "category": "Apps",
+      "status": "Store testing",
+      "about": "Checks a loaded tow vehicle and caravan against their weight limits from the compliance-plate figures, then suggests what to unload.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "towcheck/privacy-policy.html",
+      "app": true
+    },
+    {
+      "id": "chainstreak",
+      "name": "Chainstreak",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "A pay-once habit and streak tracker. Your habits stay on your phone, with no account, no ads and no subscription.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "chainstreak/privacy-policy.html",
+      "app": true
+    },
+    {
+      "id": "sizerightid",
+      "name": "SizeRightID",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "A passport and ID photo maker. Pick a preset or set your own photo requirements, and everything runs on the phone.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "app": true
+    },
+    {
+      "id": "slideout",
+      "name": "Slide Out",
+      "category": "Games",
+      "status": "In progress",
+      "about": "A casual sliding-tile puzzle game: tap tiles to slide them off the board.",
+      "tags": ["Unity", "iOS", "Android"],
+      "app": true
+    },
+    {
+      "id": "slideshow",
+      "name": "Photo Slideshow",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "Builds photo albums from local files, links and Unsplash, and plays them as full-screen slideshows for photo frames and ambient displays.",
+      "tags": ["Flutter", "iPad", "Android tablets", "macOS"]
+    },
+    {
+      "id": "tieout",
+      "name": "Tieout",
+      "category": "Web",
+      "status": "In progress",
+      "about": "Compares two Excel or CSV workbooks cell by cell in the browser, for checking that old and new data exports agree. Your files never leave your computer.",
+      "tags": ["React", "Web"]
+    },
+    {
+      "id": "static-htmls",
+      "name": "Static HTMLs",
+      "category": "Web",
+      "status": "Live",
+      "about": "Single-file web tools that run in the browser and work offline: a Victorian first home buyer planner and a start-page launcher.",
+      "tags": ["HTML", "Works offline"],
+      "repo": "https://github.com/vivekstudio/Static-HTMLs",
+      "live": "#live"
+    },
+    {
+      "id": "keepawaketool",
+      "name": "KeepAwakeTool",
+      "category": "Tools",
+      "status": "Public code",
+      "about": "A small Windows tray app that keeps your PC awake and your chat status Available while you step away, with screen-off and power-save modes.",
+      "tags": [".NET", "Windows"],
+      "repo": "https://github.com/vivekstudio/keepawaketool"
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "category": "Web",
+      "status": "Website",
+      "about": "My interactive portfolio site, with three visual styles, light and dark themes and a small terminal you can type into.",
+      "tags": ["React", "Cloudflare"]
+    },
+    {
+      "id": "homelab",
+      "name": "Homelab",
+      "category": "Infra",
+      "status": "Running",
+      "about": "My self-hosted home infrastructure: containerised services behind single sign-on, with automatic certificates, monitoring and backups.",
+      "tags": ["Proxmox", "Docker"]
+    }
+  ]
+}
