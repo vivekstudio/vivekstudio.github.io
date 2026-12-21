@@ -53,7 +53,9 @@
       "category": "Apps",
       "status": "In progress",
       "about": "Photo slideshows that loop, lock and play on a TV, for iPad, Android tablets and Mac.",
-      "tags": ["Flutter", "iPad", "Android tablets", "macOS"]
+      "tags": ["Flutter", "iPad", "Android tablets", "macOS"],
+      "privacy": "reelslide/privacy-policy.html",
+      "app": true
     },
     {
       "id": "tieout",

@@ -10,6 +10,7 @@ These are linked from the app stores, so they must never move:
 
 - `towcheck/privacy-policy.html`
 - `chainstreak/privacy-policy.html`
+- `reelslide/privacy-policy.html`
 
 New ones follow the same pattern: `<app>/privacy-policy.html`.
 

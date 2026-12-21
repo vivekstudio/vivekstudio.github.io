@@ -15,6 +15,7 @@ const check = process.argv.includes('--check');
 export const FIXED_PAGES = [
   'towcheck/privacy-policy.html',
   'chainstreak/privacy-policy.html',
+  'reelslide/privacy-policy.html',
 ];
 
 const CATEGORIES = ['Apps', 'Games', 'Web', 'Tools', 'Infra'];
