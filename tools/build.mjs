@@ -16,6 +16,7 @@ export const FIXED_PAGES = [
   'towcheck/privacy-policy.html',
   'chainstreak/privacy-policy.html',
   'keepreceipt/privacy-policy.html',
+  'icepush/privacy-policy.html',
 ];
 
 const CATEGORIES = ['Apps', 'Games', 'Web', 'Tools', 'Infra'];

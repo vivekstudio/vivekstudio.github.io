@@ -49,6 +49,16 @@
       "app": true
     },
     {
+      "id": "icepush",
+      "name": "Ice Push",
+      "category": "Games",
+      "status": "In progress",
+      "about": "A crate puzzle on ice: shove a crate and it slides until something stops it. 120 levels, a level editor and share codes.",
+      "tags": ["Flutter", "Flame", "iOS", "Android"],
+      "privacy": "icepush/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "slideshow",
       "github": "slideshow_app",
       "name": "Photo Slideshow",
