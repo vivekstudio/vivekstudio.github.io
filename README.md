@@ -11,6 +11,7 @@ These are linked from the app stores, so they must never move:
 - `towcheck/privacy-policy.html`
 - `chainstreak/privacy-policy.html`
 - `keepreceipt/privacy-policy.html`
+- `loopsandseeds/privacy-policy.html`
 
 New ones follow the same pattern: `<app>/privacy-policy.html`.
 

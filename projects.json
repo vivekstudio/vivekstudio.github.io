@@ -49,6 +49,16 @@
       "app": true
     },
     {
+      "id": "loopsandseeds",
+      "name": "Loops & Seeds",
+      "category": "Games",
+      "status": "In progress",
+      "about": "A loop-drawing puzzle game: link dots of one colour, close a loop to clear it and bloom the seeds inside.",
+      "tags": ["Unity", "iOS", "Android"],
+      "privacy": "loopsandseeds/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "slideshow",
       "github": "slideshow_app",
       "name": "Photo Slideshow",
