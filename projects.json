@@ -21,6 +21,16 @@
       "app": true
     },
     {
+      "id": "keepreceipt",
+      "name": "KeepReceipt",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "Photograph a receipt and KeepReceipt files it, works out the warranty end date and reminds you before it runs out. Everything stays on the phone.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "keepreceipt/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "sizerightid",
       "name": "SizeRightID",
       "category": "Apps",
