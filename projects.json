@@ -49,6 +49,16 @@
       "app": true
     },
     {
+      "id": "beamline",
+      "name": "Beamline",
+      "category": "Games",
+      "status": "In progress",
+      "about": "A light puzzle: turn mirrors, splitters and prisms so the lasers light every crystal. 130 levels, a daily board and a sandbox.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "beamline/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "slideshow",
       "github": "slideshow_app",
       "name": "Photo Slideshow",
