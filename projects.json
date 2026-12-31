@@ -39,6 +39,16 @@
       "app": true
     },
     {
+      "id": "tileroads",
+      "name": "Tile Roads",
+      "category": "Games",
+      "status": "In progress",
+      "about": "A calm hex tile-laying game: match roads, rivers, fields and forests, finish quests, and play a new daily run each day.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "tileroads/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "slideshow",
       "github": "slideshow_app",
       "name": "Photo Slideshow",
