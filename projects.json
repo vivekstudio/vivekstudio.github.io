@@ -40,6 +40,16 @@
       "app": true
     },
     {
+      "id": "dueday",
+      "name": "DueDay",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "Turns a mating or egg-set date into a due date with its likely range, milestones and reminders, for 20 species from sheep and cattle to chickens and quail. Everything stays on the phone.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "dueday/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "slideout",
       "name": "Slide Out",
       "category": "Games",
