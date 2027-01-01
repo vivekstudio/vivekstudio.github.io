@@ -31,6 +31,16 @@
       "app": true
     },
     {
+      "id": "woodstack",
+      "name": "WoodStack",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "Turns any firewood quote, per tonne, per load or per loose metre, into one comparable price, checks a delivered stack against the order and plans the winter's wood.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "woodstack/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "sizerightid",
       "name": "SizeRightID",
       "category": "Apps",
