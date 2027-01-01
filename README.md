@@ -11,8 +11,11 @@ These are linked from the app stores, so they must never move:
 - `towcheck/privacy-policy.html`
 - `chainstreak/privacy-policy.html`
 - `keepreceipt/privacy-policy.html`
+- `setaside/privacy-policy.html`
 
 New ones follow the same pattern: `<app>/privacy-policy.html`.
+
+`setaside/rates.json` is the tax rates file the SetAside app downloads each week, so its address must not move either. Update it each July from the SetAside repo's `docs/rates.json`.
 
 ## Add or change a project
 

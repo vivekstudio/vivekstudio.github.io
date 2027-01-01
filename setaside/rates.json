@@ -1,0 +1,75 @@
+{
+ "tables": [
+  {
+   "version": 1,
+   "year": 2026,
+   "brackets": [
+    {
+     "from": 0,
+     "rate": 0,
+     "base": 0
+    },
+    {
+     "from": 18200,
+     "rate": 0.15,
+     "base": 0
+    },
+    {
+     "from": 45000,
+     "rate": 0.3,
+     "base": 4020
+    },
+    {
+     "from": 135000,
+     "rate": 0.37,
+     "base": 31020
+    },
+    {
+     "from": 190000,
+     "rate": 0.45,
+     "base": 51370
+    }
+   ],
+   "lito": {
+    "max": 700,
+    "firstFrom": 37500,
+    "firstRate": 0.05,
+    "secondFrom": 45000,
+    "secondBase": 325,
+    "secondRate": 0.015,
+    "cutOut": 66667
+   },
+   "medicare": {
+    "rate": 0.02,
+    "lowThreshold": 28011,
+    "phaseInRate": 0.1,
+    "thresholdYear": "2025–26"
+   },
+   "help": {
+    "bands": [
+     {
+      "from": 69528,
+      "rate": 0.15,
+      "base": 0
+     },
+     {
+      "from": 129717,
+      "rate": 0.17,
+      "base": 9028
+     }
+    ],
+    "topFrom": 186051,
+    "topRate": 0.1
+   },
+   "gstRate": 0.1,
+   "sources": [
+    "Resident tax rates 2026–27: ato.gov.au, Tax rates for Australian residents",
+    "Low income tax offset: ato.gov.au, Low income tax offset",
+    "Medicare levy 2%; low-income threshold for singles is the 2025–26 figure, the latest the ATO has published: ato.gov.au, Medicare levy reduction for low-income earners",
+    "HELP 2026–27 marginal repayment bands: ato.gov.au, Study and training loan repayment thresholds and rates",
+    "GST 10%: ato.gov.au"
+   ],
+   "checkedOn": "2027-01-01"
+  }
+ ]
+}

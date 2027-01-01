@@ -31,6 +31,16 @@
       "app": true
     },
     {
+      "id": "setaside",
+      "name": "SetAside",
+      "category": "Apps",
+      "status": "In progress",
+      "about": "Shows an Australian sole trader how much of each payment to set aside for GST, income tax, Medicare and HELP. Estimates only, and everything stays on the phone.",
+      "tags": ["Flutter", "iOS", "Android"],
+      "privacy": "setaside/privacy-policy.html",
+      "app": true
+    },
+    {
       "id": "sizerightid",
       "name": "SizeRightID",
       "category": "Apps",
